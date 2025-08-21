@@ -1,0 +1,59 @@
+INFO - 2025-01-31 00:09:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-31 00:52:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-31 00:52:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-31 00:52:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-31 00:52:15 --> mysqli_sql_exception: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by in C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_pt...', 0)
+#1 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_pt...')
+#2 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_pt...')
+#3 C:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_pt...', Array, false)
+#4 C:\laragon\www\rs-asyifa\app\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\rs-asyifa\app\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+#6 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Home->index()
+#7 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\...')
+#11 {main}
+CRITICAL - 2025-01-31 00:52:15 --> In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = :id_jenis_ptk:
+AND `status_ptk` = :status_ptk:
+ORDER BY `point` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-31 00:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-01-31 00:54:05 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 135168 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

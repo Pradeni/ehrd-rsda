@@ -1,0 +1,303 @@
+INFO - 2024-09-08 05:17:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:17:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:17:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:17:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:17:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:18:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:18:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:18:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:18:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:19:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:19:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:19:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:19:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:19:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-09-08 05:20:25 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 2097160 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2024-09-08 05:20:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-09-08 05:21:07 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 2097160 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2024-09-08 05:21:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-09-08 05:21:44 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 2097160 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2024-09-08 05:21:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:21:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-09-08 05:22:26 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 2097160 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2024-09-08 05:23:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:23:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:23:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:24:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:25:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:25:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:44:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:44:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:47:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:48:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-09-08 05:48:08 --> mysqli_sql_exception: Unknown column 'id-shift' in 'field list' in D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `aj...', 0)
+#1 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `aj...')
+#2 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `aj...')
+#3 D:\PROJECT-CI\rs-asyifa\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `aj...', Array, false)
+#4 D:\PROJECT-CI\rs-asyifa\app\Models\Ajuangantishift_model.php(75): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\rs-asyifa\app\Controllers\Pengajuanshift.php(91): App\Models\Ajuangantishift_model->saveAjuangantishift(Array)
+#6 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Pengajuanshift->add()
+#7 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+#8 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\r...')
+#11 {main}
+CRITICAL - 2024-09-08 05:48:08 --> Unknown column 'id-shift' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `ajuan_ganti_shift` (`tgl_ajuan`, `id-shift`, `alasan`, `sts_approve`, `sts_approve_manajer`, `id_ptk`, `tgl_entri`) VALUES (\'2024-09-11\', NULL, \'holiday\', 1, 1, \'2\', \'2024-09-08\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ajuan_ganti_shift` (`tgl_ajuan`, `id-shift`, `alasan`, `sts_approve`, `sts_approve_manajer`, `id_ptk`, `tgl_entri`) VALUES (\'2024-09-11\', NULL, \'holiday\', 1, 1, \'2\', \'2024-09-08\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ajuan_ganti_shift` (`tgl_ajuan`, `id-shift`, `alasan`, `sts_approve`, `sts_approve_manajer`, `id_ptk`, `tgl_entri`) VALUES (\'2024-09-11\', NULL, \'holiday\', 1, 1, \'2\', \'2024-09-08\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ajuan_ganti_shift` (`tgl_ajuan`, `id-shift`, `alasan`, `sts_approve`, `sts_approve_manajer`, `id_ptk`, `tgl_entri`) VALUES (:tgl_ajuan:, :id-shift:, :alasan:, :sts_approve:, :sts_approve_manajer:, :id_ptk:, :tgl_entri:)', [...], false)
+ 5 APPPATH\Models\Ajuangantishift_model.php(75): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Pengajuanshift.php(91): App\Models\Ajuangantishift_model->saveAjuangantishift([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Pengajuanshift->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\rs-asyifa\\public\\index.php')
+INFO - 2024-09-08 05:48:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-09-08 05:48:23 --> mysqli_sql_exception: Unknown column 'sts_approve_manajer' in 'field list' in D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `aj...', 0)
+#1 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `aj...')
+#2 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `aj...')
+#3 D:\PROJECT-CI\rs-asyifa\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `aj...', Array, false)
+#4 D:\PROJECT-CI\rs-asyifa\app\Models\Ajuangantishift_model.php(75): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\rs-asyifa\app\Controllers\Pengajuanshift.php(91): App\Models\Ajuangantishift_model->saveAjuangantishift(Array)
+#6 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Pengajuanshift->add()
+#7 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+#8 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\r...')
+#11 {main}
+CRITICAL - 2024-09-08 05:48:23 --> Unknown column 'sts_approve_manajer' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `ajuan_ganti_shift` (`tgl_ajuan`, `id_shift`, `alasan`, `sts_approve`, `sts_approve_manajer`, `id_ptk`, `tgl_entri`) VALUES (\'2024-09-11\', NULL, \'holiday\', 1, 1, \'2\', \'2024-09-08\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ajuan_ganti_shift` (`tgl_ajuan`, `id_shift`, `alasan`, `sts_approve`, `sts_approve_manajer`, `id_ptk`, `tgl_entri`) VALUES (\'2024-09-11\', NULL, \'holiday\', 1, 1, \'2\', \'2024-09-08\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ajuan_ganti_shift` (`tgl_ajuan`, `id_shift`, `alasan`, `sts_approve`, `sts_approve_manajer`, `id_ptk`, `tgl_entri`) VALUES (\'2024-09-11\', NULL, \'holiday\', 1, 1, \'2\', \'2024-09-08\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ajuan_ganti_shift` (`tgl_ajuan`, `id_shift`, `alasan`, `sts_approve`, `sts_approve_manajer`, `id_ptk`, `tgl_entri`) VALUES (:tgl_ajuan:, :id_shift:, :alasan:, :sts_approve:, :sts_approve_manajer:, :id_ptk:, :tgl_entri:)', [...], false)
+ 5 APPPATH\Models\Ajuangantishift_model.php(75): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Pengajuanshift.php(91): App\Models\Ajuangantishift_model->saveAjuangantishift([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Pengajuanshift->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\rs-asyifa\\public\\index.php')
+INFO - 2024-09-08 05:49:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:49:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:49:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 05:50:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:06:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:10:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:10:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:10:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:11:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:18:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:20:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:20:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:20:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:29:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-09-08 06:29:00 --> mysqli_sql_exception: Column 'id_shift' in field list is ambiguous in D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `t_ptk`....', 0)
+#1 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `t_ptk`....')
+#2 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `t_ptk`....')
+#3 D:\PROJECT-CI\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `t_ptk`....', Array, false)
+#4 D:\PROJECT-CI\rs-asyifa\app\Models\Ajuangantishift_model.php(69): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\PROJECT-CI\rs-asyifa\app\Controllers\Pengajuanshift.php(55): App\Models\Ajuangantishift_model->getAjuangantishiftline('4')
+#6 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Pengajuanshift->approveman()
+#7 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+#8 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\r...')
+#11 {main}
+CRITICAL - 2024-09-08 06:29:00 --> Column 'id_shift' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `t_ptk`.`id_jenis_ptk` as `id_jenis_ptk`, `nip`, `nik`, `nama_ptk`, `nama_jenis_ptk`, `tgl_ajuan`, `alasan`, `id_ajuan`, `sts_approve`, `sts_approve_line`, `nm_shift`, `id_shift`
+FROM `ajuan_ganti_shift`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `r_jenis_ptk` ON `r_jenis_ptk`.`id_jenis_ptk` = `t_ptk`.`id_jenis_ptk`
+JOIN `r_shift` ON `r_shift`.`id_shift` = `ajuan_ganti_shift`.`id_shift`
+JOIN `manajer_line` ON `manajer_line`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `manajer` ON `manajer`.`id_manajer` = `manajer_line`.`id_manajer`
+WHERE `ajuan_ganti_shift`.`sts_approve` = 1
+AND `ajuan_ganti_shift`.`sts_approve_line` = 1
+AND `manajer_line`.`id_manajer` = \'4\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `t_ptk`.`id_jenis_ptk` as `id_jenis_ptk`, `nip`, `nik`, `nama_ptk`, `nama_jenis_ptk`, `tgl_ajuan`, `alasan`, `id_ajuan`, `sts_approve`, `sts_approve_line`, `nm_shift`, `id_shift`
+FROM `ajuan_ganti_shift`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `r_jenis_ptk` ON `r_jenis_ptk`.`id_jenis_ptk` = `t_ptk`.`id_jenis_ptk`
+JOIN `r_shift` ON `r_shift`.`id_shift` = `ajuan_ganti_shift`.`id_shift`
+JOIN `manajer_line` ON `manajer_line`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `manajer` ON `manajer`.`id_manajer` = `manajer_line`.`id_manajer`
+WHERE `ajuan_ganti_shift`.`sts_approve` = 1
+AND `ajuan_ganti_shift`.`sts_approve_line` = 1
+AND `manajer_line`.`id_manajer` = \'4\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `t_ptk`.`id_jenis_ptk` as `id_jenis_ptk`, `nip`, `nik`, `nama_ptk`, `nama_jenis_ptk`, `tgl_ajuan`, `alasan`, `id_ajuan`, `sts_approve`, `sts_approve_line`, `nm_shift`, `id_shift`
+FROM `ajuan_ganti_shift`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `r_jenis_ptk` ON `r_jenis_ptk`.`id_jenis_ptk` = `t_ptk`.`id_jenis_ptk`
+JOIN `r_shift` ON `r_shift`.`id_shift` = `ajuan_ganti_shift`.`id_shift`
+JOIN `manajer_line` ON `manajer_line`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `manajer` ON `manajer`.`id_manajer` = `manajer_line`.`id_manajer`
+WHERE `ajuan_ganti_shift`.`sts_approve` = 1
+AND `ajuan_ganti_shift`.`sts_approve_line` = 1
+AND `manajer_line`.`id_manajer` = \'4\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `t_ptk`.`id_jenis_ptk` as `id_jenis_ptk`, `nip`, `nik`, `nama_ptk`, `nama_jenis_ptk`, `tgl_ajuan`, `alasan`, `id_ajuan`, `sts_approve`, `sts_approve_line`, `nm_shift`, `id_shift`
+FROM `ajuan_ganti_shift`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `r_jenis_ptk` ON `r_jenis_ptk`.`id_jenis_ptk` = `t_ptk`.`id_jenis_ptk`
+JOIN `r_shift` ON `r_shift`.`id_shift` = `ajuan_ganti_shift`.`id_shift`
+JOIN `manajer_line` ON `manajer_line`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `manajer` ON `manajer`.`id_manajer` = `manajer_line`.`id_manajer`
+WHERE `ajuan_ganti_shift`.`sts_approve` = :ajuan_ganti_shift.sts_approve:
+AND `ajuan_ganti_shift`.`sts_approve_line` = :ajuan_ganti_shift.sts_approve_line:
+AND `manajer_line`.`id_manajer` = :manajer_line.id_manajer:', [...], false)
+ 5 APPPATH\Models\Ajuangantishift_model.php(69): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Pengajuanshift.php(55): App\Models\Ajuangantishift_model->getAjuangantishiftline('4')
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Pengajuanshift->approveman()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\rs-asyifa\\public\\index.php')
+INFO - 2024-09-08 06:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-09-08 06:29:21 --> Undefined array key "tgl"
+in APPPATH\Views\master\approveshiftman.php on line 105.
+ 1 APPPATH\Views\master\approveshiftman.php(105): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "tgl"', 'D:\\PROJECT-CI\\rs-asyifa\\app\\Views\\master\\approveshiftman.php', 105)
+ 2 SYSTEMPATH\View\View.php(213): include('D:\\PROJECT-CI\\rs-asyifa\\app\\Views\\master\\approveshiftman.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveshiftman', [], true)
+ 5 APPPATH\Controllers\Pengajuanshift.php(61): view('master/approveshiftman', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Pengajuanshift->approveman()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\rs-asyifa\\public\\index.php')
+INFO - 2024-09-08 06:29:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-09-08 06:29:32 --> mysqli_sql_exception: Unknown column 'tgl' in 'field list' in D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `t_ptk`....', 0)
+#1 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `t_ptk`....')
+#2 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `t_ptk`....')
+#3 D:\PROJECT-CI\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `t_ptk`....', Array, false)
+#4 D:\PROJECT-CI\rs-asyifa\app\Models\Ajuangantishift_model.php(69): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\PROJECT-CI\rs-asyifa\app\Controllers\Pengajuanshift.php(55): App\Models\Ajuangantishift_model->getAjuangantishiftline('4')
+#6 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Pengajuanshift->approveman()
+#7 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+#8 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\r...')
+#11 {main}
+CRITICAL - 2024-09-08 06:29:32 --> Unknown column 'tgl' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `t_ptk`.`id_jenis_ptk` as `id_jenis_ptk`, `nip`, `nik`, `nama_ptk`, `nama_jenis_ptk`, `tgl`, `alasan`, `id_ajuan`, `sts_approve`, `sts_approve_line`, `nm_shift`, `ajuan_ganti_shift`.`id_shift` as `id_shift`
+FROM `ajuan_ganti_shift`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `r_jenis_ptk` ON `r_jenis_ptk`.`id_jenis_ptk` = `t_ptk`.`id_jenis_ptk`
+JOIN `r_shift` ON `r_shift`.`id_shift` = `ajuan_ganti_shift`.`id_shift`
+JOIN `manajer_line` ON `manajer_line`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `manajer` ON `manajer`.`id_manajer` = `manajer_line`.`id_manajer`
+WHERE `ajuan_ganti_shift`.`sts_approve` = 1
+AND `ajuan_ganti_shift`.`sts_approve_line` = 1
+AND `manajer_line`.`id_manajer` = \'4\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `t_ptk`.`id_jenis_ptk` as `id_jenis_ptk`, `nip`, `nik`, `nama_ptk`, `nama_jenis_ptk`, `tgl`, `alasan`, `id_ajuan`, `sts_approve`, `sts_approve_line`, `nm_shift`, `ajuan_ganti_shift`.`id_shift` as `id_shift`
+FROM `ajuan_ganti_shift`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `r_jenis_ptk` ON `r_jenis_ptk`.`id_jenis_ptk` = `t_ptk`.`id_jenis_ptk`
+JOIN `r_shift` ON `r_shift`.`id_shift` = `ajuan_ganti_shift`.`id_shift`
+JOIN `manajer_line` ON `manajer_line`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `manajer` ON `manajer`.`id_manajer` = `manajer_line`.`id_manajer`
+WHERE `ajuan_ganti_shift`.`sts_approve` = 1
+AND `ajuan_ganti_shift`.`sts_approve_line` = 1
+AND `manajer_line`.`id_manajer` = \'4\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `t_ptk`.`id_jenis_ptk` as `id_jenis_ptk`, `nip`, `nik`, `nama_ptk`, `nama_jenis_ptk`, `tgl`, `alasan`, `id_ajuan`, `sts_approve`, `sts_approve_line`, `nm_shift`, `ajuan_ganti_shift`.`id_shift` as `id_shift`
+FROM `ajuan_ganti_shift`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `r_jenis_ptk` ON `r_jenis_ptk`.`id_jenis_ptk` = `t_ptk`.`id_jenis_ptk`
+JOIN `r_shift` ON `r_shift`.`id_shift` = `ajuan_ganti_shift`.`id_shift`
+JOIN `manajer_line` ON `manajer_line`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `manajer` ON `manajer`.`id_manajer` = `manajer_line`.`id_manajer`
+WHERE `ajuan_ganti_shift`.`sts_approve` = 1
+AND `ajuan_ganti_shift`.`sts_approve_line` = 1
+AND `manajer_line`.`id_manajer` = \'4\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `t_ptk`.`id_jenis_ptk` as `id_jenis_ptk`, `nip`, `nik`, `nama_ptk`, `nama_jenis_ptk`, `tgl`, `alasan`, `id_ajuan`, `sts_approve`, `sts_approve_line`, `nm_shift`, `ajuan_ganti_shift`.`id_shift` as `id_shift`
+FROM `ajuan_ganti_shift`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `r_jenis_ptk` ON `r_jenis_ptk`.`id_jenis_ptk` = `t_ptk`.`id_jenis_ptk`
+JOIN `r_shift` ON `r_shift`.`id_shift` = `ajuan_ganti_shift`.`id_shift`
+JOIN `manajer_line` ON `manajer_line`.`id_ptk` = `ajuan_ganti_shift`.`id_ptk`
+JOIN `manajer` ON `manajer`.`id_manajer` = `manajer_line`.`id_manajer`
+WHERE `ajuan_ganti_shift`.`sts_approve` = :ajuan_ganti_shift.sts_approve:
+AND `ajuan_ganti_shift`.`sts_approve_line` = :ajuan_ganti_shift.sts_approve_line:
+AND `manajer_line`.`id_manajer` = :manajer_line.id_manajer:', [...], false)
+ 5 APPPATH\Models\Ajuangantishift_model.php(69): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Pengajuanshift.php(55): App\Models\Ajuangantishift_model->getAjuangantishiftline('4')
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Pengajuanshift->approveman()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\rs-asyifa\\public\\index.php')
+INFO - 2024-09-08 06:29:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-09-08 06:29:44 --> Undefined array key "id_ptk"
+in APPPATH\Views\master\approveshiftman.php on line 107.
+ 1 APPPATH\Views\master\approveshiftman.php(107): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_ptk"', 'D:\\PROJECT-CI\\rs-asyifa\\app\\Views\\master\\approveshiftman.php', 107)
+ 2 SYSTEMPATH\View\View.php(213): include('D:\\PROJECT-CI\\rs-asyifa\\app\\Views\\master\\approveshiftman.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveshiftman', [], true)
+ 5 APPPATH\Controllers\Pengajuanshift.php(61): view('master/approveshiftman', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Pengajuanshift->approveman()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengajuanshift))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\rs-asyifa\\public\\index.php')
+INFO - 2024-09-08 06:30:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:30:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:32:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:42:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:43:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:43:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 13:43:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:43:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:46:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:46:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:46:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:46:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:49:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:50:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:54:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:54:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:56:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 13:56:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:56:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-09-08 06:57:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-09-08 06:57:26 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 2097160 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

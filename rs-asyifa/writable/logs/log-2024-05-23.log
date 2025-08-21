@@ -1,0 +1,394 @@
+INFO - 2024-05-23 06:35:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 06:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 06:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 06:41:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 06:41:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 06:41:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 06:44:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:44:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:45:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:55:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:55:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:55:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:55:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:56:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:57:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:57:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:57:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:58:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:58:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:59:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:59:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:59:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 13:59:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:00:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:00:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:00:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:01:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:02:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:02:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:02:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:02:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:02:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:02:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:08:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:08:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:08:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:09:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-05-23 07:09:51 --> Undefined index: no_hp
+in APPPATH\Views\master\approveajuanijin.php on line 117.
+ 1 APPPATH\Views\master\approveajuanijin.php(117): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: no_hp', 'D:\\PROJECT-CI\\yuwono\\app\\Views\\master\\approveajuanijin.php', 117, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('D:\\PROJECT-CI\\yuwono\\app\\Views\\master\\approveajuanijin.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuanijin', [], true)
+ 5 APPPATH\Controllers\Ijin.php(129): view('master/approveajuanijin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Ijin->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ijin))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 07:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:10:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:21:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:21:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:21:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:22:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:22:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:22:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:23:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:24:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:24:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:25:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:25:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:26:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:26:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:26:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:26:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:32:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:32:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:32:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:32:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 14:32:43 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(138): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 14:32:43 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:43\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:43\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:43\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(138): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 14:32:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 14:32:44 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(138): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 14:32:44 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:44\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:44\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:44\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(138): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 14:32:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 14:32:44 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(138): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 14:32:44 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:44\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:44\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:32:44\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(138): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 14:34:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:34:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:34:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:34:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 14:34:51 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(138): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 14:34:51 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:34:51\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:34:51\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'14:34:51\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(138): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 07:35:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:38:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:38:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:38:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:38:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:53:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:53:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:54:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:54:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:54:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:55:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:55:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:55:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:55:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:55:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:55:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:55:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:55:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:56:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 07:56:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 14:59:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 15:00:53 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 15:00:53 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 15:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 15:00:53 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 15:00:53 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 15:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 15:00:53 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 15:00:53 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 15:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 15:00:53 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 15:00:53 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:53\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 15:00:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-05-23 15:00:54 --> mysqli_sql_exception: Duplicate entry '602-2024-05-23-1' for key 'PRIMARY' in D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\yuwono\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tw...', 0)
+#1 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tw...')
+#2 D:\PROJECT-CI\yuwono\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tw...')
+#3 D:\PROJECT-CI\yuwono\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tw...', Array, false)
+#4 D:\PROJECT-CI\yuwono\app\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\yuwono\app\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi(Array)
+#6 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(934): App\Controllers\Absenin->add()
+#7 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+#8 D:\PROJECT-CI\yuwono\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\yuwono\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\yuwono\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\y...')
+#11 {main}
+CRITICAL - 2024-05-23 15:00:54 --> Duplicate entry '602-2024-05-23-1' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:54\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:54\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (\'602\', \'2\', \'2024-05-23\', \'15:00:54\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tweb_pegawai_hadir` (`NO_INDUK`, `ID_PEGAWAI`, `TANGGAL`, `JAM`, `STATUS`) VALUES (:NO_INDUK:, :ID_PEGAWAI:, :TANGGAL:, :JAM:, :STATUS:)', [...], false)
+ 5 APPPATH\Models\Absensi_model.php(185): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Absenin.php(213): App\Models\Absensi_model->saveAbsensi([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absenin->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absenin))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\yuwono\\public\\index.php')
+INFO - 2024-05-23 15:06:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-23 15:06:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

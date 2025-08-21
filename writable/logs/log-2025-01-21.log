@@ -1,0 +1,210 @@
+INFO - 2025-01-21 08:42:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:42:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:42:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-21 08:42:52 --> mysqli_sql_exception: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by in C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_pt...', 0)
+#1 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_pt...')
+#2 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_pt...')
+#3 C:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_pt...', Array, false)
+#4 C:\laragon\www\rs-asyifa\app\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\rs-asyifa\app\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+#6 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Home->index()
+#7 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\...')
+#11 {main}
+CRITICAL - 2025-01-21 08:42:52 --> In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = :id_jenis_ptk:
+AND `status_ptk` = :status_ptk:
+ORDER BY `point` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-21 08:44:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:44:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:44:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:44:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:44:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:47:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:48:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:48:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:48:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:52:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:52:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:52:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:52:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:52:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:52:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 08:52:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-21 08:52:48 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 89.
+ 1 APPPATH\Views\master\approveajuan.php(89): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+WARNING - 2025-01-21 08:52:48 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 89.
+ 1 APPPATH\Views\master\approveajuan.php(89): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-21 09:01:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-21 09:01:19 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 89.
+ 1 APPPATH\Views\master\approveajuan.php(89): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+WARNING - 2025-01-21 09:01:19 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 89.
+ 1 APPPATH\Views\master\approveajuan.php(89): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-21 09:03:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-21 09:03:35 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 89.
+ 1 APPPATH\Views\master\approveajuan.php(89): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+WARNING - 2025-01-21 09:03:35 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 89.
+ 1 APPPATH\Views\master\approveajuan.php(89): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-21 09:05:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-21 09:05:35 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 91.
+ 1 APPPATH\Views\master\approveajuan.php(91): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+WARNING - 2025-01-21 09:05:35 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 91.
+ 1 APPPATH\Views\master\approveajuan.php(91): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-21 09:10:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 09:11:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-21 09:11:36 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 91.
+ 1 APPPATH\Views\master\approveajuan.php(91): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+WARNING - 2025-01-21 09:11:36 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\master\approveajuan.php on line 91.
+ 1 APPPATH\Views\master\approveajuan.php(91): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\master\\approveajuan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('master/approveajuan', [], true)
+ 5 APPPATH\Controllers\Lembur.php(227): view('master/approveajuan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->pengajuan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-21 09:17:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 09:17:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-21 09:17:25 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH\Views\report\lembur.php on line 186.
+ 1 APPPATH\Views\report\lembur.php(186): strtotime(null)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\lembur.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/lembur', [], true)
+ 5 APPPATH\Controllers\Lembur.php(166): view('report/lembur', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Lembur->report()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Lembur))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-21 10:08:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 10:08:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 10:08:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 10:09:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 11:25:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 14:45:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 14:45:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 14:45:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 14:45:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 14:45:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 14:46:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-21 14:47:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

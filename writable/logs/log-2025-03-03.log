@@ -1,0 +1,55 @@
+INFO - 2025-03-03 06:52:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 00:00:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 12:50:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 12:50:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 12:50:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 12:50:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 12:50:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 12:50:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 12:50:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-03 12:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-03-03 12:50:38 --> mysqli_sql_exception: Incorrect DATE value: '2025-2-29' in D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 D:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 D:\laragon\www\rs-asyifa\app\Views\func.php(327): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 D:\laragon\www\rs-asyifa\app\Views\func.php(770): sts_absen('4129', '2025-2-29')
+#6 D:\laragon\www\rs-asyifa\app\Views\report\perpegawai.php(144): jumalphabln('4129', '2', '2025')
+#7 D:\laragon\www\rs-asyifa\system\View\View.php(213): include('D:\\laragon\\www\\...')
+#8 D:\laragon\www\rs-asyifa\system\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#9 D:\laragon\www\rs-asyifa\system\Common.php(1184): CodeIgniter\View\View->render('report/perpegaw...', Array, true)
+#10 D:\laragon\www\rs-asyifa\app\Controllers\Absensi.php(489): view('report/perpegaw...', Array)
+#11 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+#12 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+#13 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 D:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#15 D:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\...')
+#16 {main}
+CRITICAL - 2025-03-03 12:50:38 --> Incorrect DATE value: '2025-2-29'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = :tgl_libur:', [...], false)
+ 5 APPPATH\Views\func.php(327): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Views\func.php(770): sts_absen('4129', '2025-2-29')
+ 7 APPPATH\Views\report\perpegawai.php(144): jumalphabln('4129', '2', '2025')
+ 8 SYSTEMPATH\View\View.php(213): include('D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\perpegawai.php')
+ 9 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/perpegawai', [], true)
+11 APPPATH\Controllers\Absensi.php(489): view('report/perpegawai', [...])
+12 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+13 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+14 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')

@@ -1,0 +1,99 @@
+ERROR - 2025-02-05 03:37:48 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'absen_rsda' in D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'absen_rsda', 3306, '', 0)
+#1 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\laragon\www\rs-asyifa\app\Models\Tapel_model.php(14): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\laragon\www\rs-asyifa\app\Controllers\Cpanel.php(14): App\Models\Tapel_model->getTapel()
+#6 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Cpanel->index()
+#7 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpanel))
+#8 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\...')
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'absen_rsda' in D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 D:\laragon\www\rs-asyifa\app\Models\Tapel_model.php(14): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\laragon\www\rs-asyifa\app\Controllers\Cpanel.php(14): App\Models\Tapel_model->getTapel()
+#5 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Cpanel->index()
+#6 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpanel))
+#7 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 D:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\...')
+#10 {main}
+CRITICAL - 2025-02-05 03:37:48 --> Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'absen_rsda'
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `r_tapel`', [], false)
+ 3 APPPATH\Models\Tapel_model.php(14): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Cpanel.php(14): App\Models\Tapel_model->getTapel()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Cpanel->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpanel))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-02-05 03:39:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-02-05 03:39:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-02-05 03:39:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-02-05 03:39:28 --> mysqli_sql_exception: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by in D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_pt...', 0)
+#1 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_pt...')
+#2 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_pt...')
+#3 D:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_pt...', Array, false)
+#4 D:\laragon\www\rs-asyifa\app\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\laragon\www\rs-asyifa\app\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+#6 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Home->index()
+#7 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\...')
+#11 {main}
+CRITICAL - 2025-02-05 03:39:28 --> In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = :id_jenis_ptk:
+AND `status_ptk` = :status_ptk:
+ORDER BY `point` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-02-05 03:40:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-02-05 03:40:46 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 266240 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

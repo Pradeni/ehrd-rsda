@@ -1,0 +1,71 @@
+INFO - 2024-06-11 02:59:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 02:59:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 02:59:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 02:59:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 02:59:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:03:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:03:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:07:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-06-11 03:08:38 --> mysqli_sql_exception: Column 'nama_panggilan' cannot be null in D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `t_...', 0)
+#1 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `t_...')
+#2 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `t_...')
+#3 D:\PROJECT-CI\rs-asyifa\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `t_...', Array, false)
+#4 D:\PROJECT-CI\rs-asyifa\app\Models\Pegawai_model.php(182): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\rs-asyifa\app\Controllers\Import.php(108): App\Models\Pegawai_model->savePegawai(Array)
+#6 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Import->add()
+#7 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Import))
+#8 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\r...')
+#11 {main}
+CRITICAL - 2024-06-11 03:08:38 --> Column 'nama_panggilan' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `t_ptk` (`nip`, `nik`, `nama_ptk`, `nama_panggilan`, `id_divisi`, `kd_jenis_kelamin`, `id_jenis_ptk`, `alamat`, `no_hp`, `tempat_lahir`, `tgl_lahir`, `tgl_join`, `batas_cuti`, `nomor_absensi`, `status_ptk`, `password`) VALUES (\'DA08291121\', \'-\', \'CICIH ANITA, SPD\', NULL, \'13\', \'2\', \'2\', \'BREBES\', \'088232937258\', \'BREBES\', \'1997-06-24\', NULL, NULL, \'218\', 1, \'$2y$10$mg32yvBMrdNyktty3dhCFuF7IgHNUtN2bSUAIEwe2mcQtkQOCkgny\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `t_ptk` (`nip`, `nik`, `nama_ptk`, `nama_panggilan`, `id_divisi`, `kd_jenis_kelamin`, `id_jenis_ptk`, `alamat`, `no_hp`, `tempat_lahir`, `tgl_lahir`, `tgl_join`, `batas_cuti`, `nomor_absensi`, `status_ptk`, `password`) VALUES (\'DA08291121\', \'-\', \'CICIH ANITA, SPD\', NULL, \'13\', \'2\', \'2\', \'BREBES\', \'088232937258\', \'BREBES\', \'1997-06-24\', NULL, NULL, \'218\', 1, \'$2y$10$mg32yvBMrdNyktty3dhCFuF7IgHNUtN2bSUAIEwe2mcQtkQOCkgny\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `t_ptk` (`nip`, `nik`, `nama_ptk`, `nama_panggilan`, `id_divisi`, `kd_jenis_kelamin`, `id_jenis_ptk`, `alamat`, `no_hp`, `tempat_lahir`, `tgl_lahir`, `tgl_join`, `batas_cuti`, `nomor_absensi`, `status_ptk`, `password`) VALUES (\'DA08291121\', \'-\', \'CICIH ANITA, SPD\', NULL, \'13\', \'2\', \'2\', \'BREBES\', \'088232937258\', \'BREBES\', \'1997-06-24\', NULL, NULL, \'218\', 1, \'$2y$10$mg32yvBMrdNyktty3dhCFuF7IgHNUtN2bSUAIEwe2mcQtkQOCkgny\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `t_ptk` (`nip`, `nik`, `nama_ptk`, `nama_panggilan`, `id_divisi`, `kd_jenis_kelamin`, `id_jenis_ptk`, `alamat`, `no_hp`, `tempat_lahir`, `tgl_lahir`, `tgl_join`, `batas_cuti`, `nomor_absensi`, `status_ptk`, `password`) VALUES (:nip:, :nik:, :nama_ptk:, :nama_panggilan:, :id_divisi:, :kd_jenis_kelamin:, :id_jenis_ptk:, :alamat:, :no_hp:, :tempat_lahir:, :tgl_lahir:, :tgl_join:, :batas_cuti:, :nomor_absensi:, :status_ptk:, :password:)', [...], false)
+ 5 APPPATH\Models\Pegawai_model.php(182): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Import.php(108): App\Models\Pegawai_model->savePegawai([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Import->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Import))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\rs-asyifa\\public\\index.php')
+INFO - 2024-06-11 03:09:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:09:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-06-11 03:10:09 --> mysqli_sql_exception: Column 'nama_panggilan' cannot be null in D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\PROJECT-CI\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `t_...', 0)
+#1 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `t_...')
+#2 D:\PROJECT-CI\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `t_...')
+#3 D:\PROJECT-CI\rs-asyifa\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `t_...', Array, false)
+#4 D:\PROJECT-CI\rs-asyifa\app\Models\Pegawai_model.php(182): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\PROJECT-CI\rs-asyifa\app\Controllers\Import.php(108): App\Models\Pegawai_model->savePegawai(Array)
+#6 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Import->add()
+#7 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Import))
+#8 D:\PROJECT-CI\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\PROJECT-CI\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 D:\PROJECT-CI\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\r...')
+#11 {main}
+CRITICAL - 2024-06-11 03:10:09 --> Column 'nama_panggilan' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `t_ptk` (`nip`, `nik`, `nama_ptk`, `nama_panggilan`, `id_divisi`, `kd_jenis_kelamin`, `id_jenis_ptk`, `alamat`, `no_hp`, `tempat_lahir`, `tgl_lahir`, `tgl_join`, `batas_cuti`, `nomor_absensi`, `status_ptk`, `password`) VALUES (\'DA08291121\', \'-\', \'CICIH ANITA, SPD\', NULL, \'13\', \'2\', \'2\', \'BREBES\', \'088232937258\', \'BREBES\', \'1997-06-24\', NULL, NULL, \'218\', 1, \'$2y$10$twFH4SI1NyF.T9Jid8blp.X7FbS2ixmrMMLm2jbs/vfXmMbmAD/Cq\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `t_ptk` (`nip`, `nik`, `nama_ptk`, `nama_panggilan`, `id_divisi`, `kd_jenis_kelamin`, `id_jenis_ptk`, `alamat`, `no_hp`, `tempat_lahir`, `tgl_lahir`, `tgl_join`, `batas_cuti`, `nomor_absensi`, `status_ptk`, `password`) VALUES (\'DA08291121\', \'-\', \'CICIH ANITA, SPD\', NULL, \'13\', \'2\', \'2\', \'BREBES\', \'088232937258\', \'BREBES\', \'1997-06-24\', NULL, NULL, \'218\', 1, \'$2y$10$twFH4SI1NyF.T9Jid8blp.X7FbS2ixmrMMLm2jbs/vfXmMbmAD/Cq\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `t_ptk` (`nip`, `nik`, `nama_ptk`, `nama_panggilan`, `id_divisi`, `kd_jenis_kelamin`, `id_jenis_ptk`, `alamat`, `no_hp`, `tempat_lahir`, `tgl_lahir`, `tgl_join`, `batas_cuti`, `nomor_absensi`, `status_ptk`, `password`) VALUES (\'DA08291121\', \'-\', \'CICIH ANITA, SPD\', NULL, \'13\', \'2\', \'2\', \'BREBES\', \'088232937258\', \'BREBES\', \'1997-06-24\', NULL, NULL, \'218\', 1, \'$2y$10$twFH4SI1NyF.T9Jid8blp.X7FbS2ixmrMMLm2jbs/vfXmMbmAD/Cq\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `t_ptk` (`nip`, `nik`, `nama_ptk`, `nama_panggilan`, `id_divisi`, `kd_jenis_kelamin`, `id_jenis_ptk`, `alamat`, `no_hp`, `tempat_lahir`, `tgl_lahir`, `tgl_join`, `batas_cuti`, `nomor_absensi`, `status_ptk`, `password`) VALUES (:nip:, :nik:, :nama_ptk:, :nama_panggilan:, :id_divisi:, :kd_jenis_kelamin:, :id_jenis_ptk:, :alamat:, :no_hp:, :tempat_lahir:, :tgl_lahir:, :tgl_join:, :batas_cuti:, :nomor_absensi:, :status_ptk:, :password:)', [...], false)
+ 5 APPPATH\Models\Pegawai_model.php(182): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Import.php(108): App\Models\Pegawai_model->savePegawai([...])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Import->add()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Import))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\PROJECT-CI\\rs-asyifa\\public\\index.php')
+INFO - 2024-06-11 03:10:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:10:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:11:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:11:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:12:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:13:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-06-11 03:15:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

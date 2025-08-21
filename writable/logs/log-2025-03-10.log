@@ -1,0 +1,63 @@
+INFO - 2025-03-10 03:29:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:29:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:29:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:29:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:31:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:32:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:33:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:33:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-03-10 03:33:29 --> mysqli_sql_exception: Incorrect DATE value: '2025-2-29' in D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 D:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 D:\laragon\www\rs-asyifa\app\Views\func.php(869): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 D:\laragon\www\rs-asyifa\app\Views\report\perpegawai.php(125): jumterlambatbln('4083', '2', '2025')
+#6 D:\laragon\www\rs-asyifa\system\View\View.php(213): include('D:\\laragon\\www\\...')
+#7 D:\laragon\www\rs-asyifa\system\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#8 D:\laragon\www\rs-asyifa\system\Common.php(1184): CodeIgniter\View\View->render('report/perpegaw...', Array, true)
+#9 D:\laragon\www\rs-asyifa\app\Controllers\Absensi.php(496): view('report/perpegaw...', Array)
+#10 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+#11 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+#12 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 D:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#14 D:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-03-10 03:33:30 --> Incorrect DATE value: '2025-2-29'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `tweb_pegawai_hadir`
+WHERE `ID_PEGAWAI` = \'4083\'
+AND `STATUS` = 0
+AND `TANGGAL` = \'2025-2-29\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `tweb_pegawai_hadir`
+WHERE `ID_PEGAWAI` = \'4083\'
+AND `STATUS` = 0
+AND `TANGGAL` = \'2025-2-29\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `tweb_pegawai_hadir`
+WHERE `ID_PEGAWAI` = \'4083\'
+AND `STATUS` = 0
+AND `TANGGAL` = \'2025-2-29\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `tweb_pegawai_hadir`
+WHERE `ID_PEGAWAI` = :ID_PEGAWAI:
+AND `STATUS` = :STATUS:
+AND `TANGGAL` = :TANGGAL:', [...], false)
+ 5 APPPATH\Views\func.php(869): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Views\report\perpegawai.php(125): jumterlambatbln('4083', '2', '2025')
+ 7 SYSTEMPATH\View\View.php(213): include('D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\perpegawai.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/perpegawai', [], true)
+10 APPPATH\Controllers\Absensi.php(496): view('report/perpegawai', [...])
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-10 03:33:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-10 03:33:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,260 @@
+INFO - 2025-01-07 07:01:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:01:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:01:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:02:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:03:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:05:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:07:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:10:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:11:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:36:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:37:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:40:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:44:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-01-07 07:45:19 --> Trait "App\Controllers\Dompdf\Dompdf" not found
+in APPPATH\Controllers\Jadwaltgl.php on line 11.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-01-07 07:47:21 --> Trait "App\Controllers\Dompdf\Dompdf" not found
+in APPPATH\Controllers\Jadwaltgl.php on line 11.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-01-07 07:47:26 --> Trait "App\Controllers\Dompdf\Dompdf" not found
+in APPPATH\Controllers\Jadwaltgl.php on line 11.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2025-01-07 07:47:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:47:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:47:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-07 07:47:39 --> mysqli_sql_exception: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by in C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_pt...', 0)
+#1 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_pt...')
+#2 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_pt...')
+#3 C:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_pt...', Array, false)
+#4 C:\laragon\www\rs-asyifa\app\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\rs-asyifa\app\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+#6 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Home->index()
+#7 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\...')
+#11 {main}
+CRITICAL - 2025-01-07 07:47:39 --> In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = :id_jenis_ptk:
+AND `status_ptk` = :status_ptk:
+ORDER BY `point` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-07 07:48:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-07 07:48:19 --> mysqli_sql_exception: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by in C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_pt...', 0)
+#1 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_pt...')
+#2 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_pt...')
+#3 C:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_pt...', Array, false)
+#4 C:\laragon\www\rs-asyifa\app\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\rs-asyifa\app\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+#6 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Home->index()
+#7 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\...')
+#11 {main}
+CRITICAL - 2025-01-07 07:48:19 --> In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = :id_jenis_ptk:
+AND `status_ptk` = :status_ptk:
+ORDER BY `point` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-07 07:48:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-07 07:48:20 --> mysqli_sql_exception: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by in C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_pt...', 0)
+#1 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_pt...')
+#2 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_pt...')
+#3 C:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_pt...', Array, false)
+#4 C:\laragon\www\rs-asyifa\app\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\rs-asyifa\app\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+#6 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Home->index()
+#7 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\...')
+#11 {main}
+CRITICAL - 2025-01-07 07:48:20 --> In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = :id_jenis_ptk:
+AND `status_ptk` = :status_ptk:
+ORDER BY `point` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-07 07:48:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:48:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:48:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-07 07:48:32 --> mysqli_sql_exception: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by in C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_pt...', 0)
+#1 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_pt...')
+#2 C:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_pt...')
+#3 C:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_pt...', Array, false)
+#4 C:\laragon\www\rs-asyifa\app\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\rs-asyifa\app\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+#6 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Home->index()
+#7 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\...')
+#11 {main}
+CRITICAL - 2025-01-07 07:48:32 --> In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'absen_rsda.t_ptk.nama_ptk'; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = 1
+AND `status_ptk` = 1
+ORDER BY `point` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `nama_ptk`, sum(nilai) as point
+FROM `t_point`
+JOIN `t_ptk` ON `t_ptk`.`id_ptk` = `t_point`.`id_ptk`
+WHERE `id_jenis_ptk` = :id_jenis_ptk:
+AND `status_ptk` = :status_ptk:
+ORDER BY `point` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Point_model.php(20): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(30): App\Models\Point_model->getPointdosen()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-07 07:49:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:50:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:55:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-01-07 07:55:22 --> Undefined property: App\Controllers\Jadwaltgl::$load
+in APPPATH\Controllers\Jadwaltgl.php on line 169.
+ 1 APPPATH\Controllers\Jadwaltgl.php(169): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Jadwaltgl::$load', 'C:\\laragon\\www\\rs-asyifa\\app\\Controllers\\Jadwaltgl.php', 169)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Jadwaltgl->printJadwal()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwaltgl))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-01-07 07:56:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:56:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:56:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-07 07:57:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-01-07 07:57:42 --> Undefined property: App\Controllers\Jadwaltgl::$load
+in APPPATH\Controllers\Jadwaltgl.php on line 170.
+ 1 APPPATH\Controllers\Jadwaltgl.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Jadwaltgl::$load', 'C:\\laragon\\www\\rs-asyifa\\app\\Controllers\\Jadwaltgl.php', 170)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Jadwaltgl->printJadwal()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwaltgl))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\laragon\\www\\rs-asyifa\\public\\index.php')

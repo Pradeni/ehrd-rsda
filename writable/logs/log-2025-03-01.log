@@ -1,0 +1,260 @@
+INFO - 2025-03-01 15:28:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:28:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:28:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:28:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:28:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:28:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:29:10 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 266240 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2025-03-01 15:30:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:30:58 --> Call to undefined function jumcutipertanggal()
+in APPPATH\Views\report\pertanggal.php on line 108.
+ 1 SYSTEMPATH\View\View.php(213): include()
+ 2 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/pertanggal', [], true)
+ 4 APPPATH\Controllers\Absensi.php(150): view('report/pertanggal', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->pertanggal()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 15:35:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:35:24 --> Class "App\Controllers\Cuti_model" not found
+in APPPATH\Controllers\Absensi.php on line 106.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->pertanggal()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 15:36:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:36:06 --> Undefined variable $cutiModel
+in APPPATH\Views\report\pertanggal.php on line 108.
+ 1 APPPATH\Views\report\pertanggal.php(108): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cutiModel', 'D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\pertanggal.php', 108)
+ 2 SYSTEMPATH\View\View.php(213): include('D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\pertanggal.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/pertanggal', [], true)
+ 5 APPPATH\Controllers\Absensi.php(152): view('report/pertanggal', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->pertanggal()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 15:37:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:37:46 --> Undefined variable $pegawai
+in APPPATH\Views\report\pertanggal.php on line 108.
+ 1 APPPATH\Views\report\pertanggal.php(108): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pegawai', 'D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\pertanggal.php', 108)
+ 2 SYSTEMPATH\View\View.php(213): include('D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\pertanggal.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/pertanggal', [], true)
+ 5 APPPATH\Controllers\Absensi.php(148): view('report/pertanggal', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->pertanggal()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 15:39:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:39:06 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::select()
+in APPPATH\Models\Cuti_model.php on line 104.
+ 1 APPPATH\Views\report\pertanggal.php(100): App\Models\Cuti_model->jumcutipertanggal('3857', '2025-01-26', '2025-02-25')
+ 2 SYSTEMPATH\View\View.php(213): include('D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\pertanggal.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/pertanggal', [], true)
+ 5 APPPATH\Controllers\Absensi.php(148): view('report/pertanggal', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->pertanggal()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 15:40:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:40:31 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 266240 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2025-03-01 15:41:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:41:38 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 266240 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2025-03-01 15:42:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:42:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-03-01 15:42:27 --> mysqli_sql_exception: Incorrect DATE value: '2025-2-29' in D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 D:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 D:\laragon\www\rs-asyifa\app\Views\func.php(327): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 D:\laragon\www\rs-asyifa\app\Views\func.php(770): sts_absen('3860', '2025-2-29')
+#6 D:\laragon\www\rs-asyifa\app\Views\report\perpegawai.php(144): jumalphabln('3860', '2', '2025')
+#7 D:\laragon\www\rs-asyifa\system\View\View.php(213): include('D:\\laragon\\www\\...')
+#8 D:\laragon\www\rs-asyifa\system\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#9 D:\laragon\www\rs-asyifa\system\Common.php(1184): CodeIgniter\View\View->render('report/perpegaw...', Array, true)
+#10 D:\laragon\www\rs-asyifa\app\Controllers\Absensi.php(489): view('report/perpegaw...', Array)
+#11 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+#12 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+#13 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 D:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#15 D:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\...')
+#16 {main}
+CRITICAL - 2025-03-01 15:42:27 --> Incorrect DATE value: '2025-2-29'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = :tgl_libur:', [...], false)
+ 5 APPPATH\Views\func.php(327): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Views\func.php(770): sts_absen('3860', '2025-2-29')
+ 7 APPPATH\Views\report\perpegawai.php(144): jumalphabln('3860', '2', '2025')
+ 8 SYSTEMPATH\View\View.php(213): include('D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\perpegawai.php')
+ 9 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/perpegawai', [], true)
+11 APPPATH\Controllers\Absensi.php(489): view('report/perpegawai', [...])
+12 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+13 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+14 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 15:42:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:42:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:43:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-03-01 15:43:12 --> mysqli_sql_exception: Incorrect DATE value: '2025-2-29' in D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 D:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 D:\laragon\www\rs-asyifa\app\Views\func.php(327): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 D:\laragon\www\rs-asyifa\app\Views\func.php(770): sts_absen('3860', '2025-2-29')
+#6 D:\laragon\www\rs-asyifa\app\Views\report\perpegawai.php(144): jumalphabln('3860', '2', '2025')
+#7 D:\laragon\www\rs-asyifa\system\View\View.php(213): include('D:\\laragon\\www\\...')
+#8 D:\laragon\www\rs-asyifa\system\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#9 D:\laragon\www\rs-asyifa\system\Common.php(1184): CodeIgniter\View\View->render('report/perpegaw...', Array, true)
+#10 D:\laragon\www\rs-asyifa\app\Controllers\Absensi.php(489): view('report/perpegaw...', Array)
+#11 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+#12 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+#13 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 D:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#15 D:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\...')
+#16 {main}
+CRITICAL - 2025-03-01 15:43:12 --> Incorrect DATE value: '2025-2-29'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = :tgl_libur:', [...], false)
+ 5 APPPATH\Views\func.php(327): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Views\func.php(770): sts_absen('3860', '2025-2-29')
+ 7 APPPATH\Views\report\perpegawai.php(144): jumalphabln('3860', '2', '2025')
+ 8 SYSTEMPATH\View\View.php(213): include('D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\perpegawai.php')
+ 9 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/perpegawai', [], true)
+11 APPPATH\Controllers\Absensi.php(489): view('report/perpegawai', [...])
+12 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+13 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+14 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 15:44:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:44:25 --> Cannot access offset of type string on string
+in APPPATH\Views\report\pertanggal.php on line 111.
+ 1 SYSTEMPATH\View\View.php(213): include()
+ 2 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/pertanggal', [], true)
+ 4 APPPATH\Controllers\Absensi.php(148): view('report/pertanggal', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->pertanggal()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 15:44:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-01 15:45:04 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 266240 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 292.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2025-03-01 15:45:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:51:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 15:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-03-01 15:58:25 --> mysqli_sql_exception: Incorrect DATE value: '2025-2-29' in D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 D:\laragon\www\rs-asyifa\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 D:\laragon\www\rs-asyifa\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 D:\laragon\www\rs-asyifa\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 D:\laragon\www\rs-asyifa\app\Views\func.php(327): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 D:\laragon\www\rs-asyifa\app\Views\func.php(770): sts_absen('3860', '2025-2-29')
+#6 D:\laragon\www\rs-asyifa\app\Views\report\perpegawai.php(144): jumalphabln('3860', '2', '2025')
+#7 D:\laragon\www\rs-asyifa\system\View\View.php(213): include('D:\\laragon\\www\\...')
+#8 D:\laragon\www\rs-asyifa\system\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#9 D:\laragon\www\rs-asyifa\system\Common.php(1184): CodeIgniter\View\View->render('report/perpegaw...', Array, true)
+#10 D:\laragon\www\rs-asyifa\app\Controllers\Absensi.php(489): view('report/perpegaw...', Array)
+#11 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+#12 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+#13 D:\laragon\www\rs-asyifa\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 D:\laragon\www\rs-asyifa\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#15 D:\laragon\www\rs-asyifa\system\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\...')
+#16 {main}
+CRITICAL - 2025-03-01 15:58:25 --> Incorrect DATE value: '2025-2-29'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = \'2025-2-29\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `libur_besar`
+WHERE `tgl_libur` = :tgl_libur:', [...], false)
+ 5 APPPATH\Views\func.php(327): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Views\func.php(770): sts_absen('3860', '2025-2-29')
+ 7 APPPATH\Views\report\perpegawai.php(144): jumalphabln('3860', '2', '2025')
+ 8 SYSTEMPATH\View\View.php(213): include('D:\\laragon\\www\\rs-asyifa\\app\\Views\\report\\perpegawai.php')
+ 9 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('report/perpegawai', [], true)
+11 APPPATH\Controllers\Absensi.php(489): view('report/perpegawai', [...])
+12 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Absensi->perpegawai()
+13 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absensi))
+14 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\laragon\\www\\rs-asyifa\\public\\index.php')
+INFO - 2025-03-01 22:58:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 23:07:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 23:08:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 23:08:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 23:09:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 23:09:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 23:10:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 23:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:13:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 23:13:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-01 16:14:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
